@@ -2,6 +2,7 @@ import fs from 'node:fs/promises'
 import os from 'node:os'
 import path from 'node:path'
 import { EventEmitter } from 'node:events'
+import { Agent } from 'node:https'
 import { PassThrough } from 'node:stream'
 import { beforeEach, describe, test, mock } from 'node:test'
 import sinon from 'sinon'
@@ -43,7 +44,10 @@ const httpsGetMock = sinon.spy((options, onResponse) => {
   return request
 })
 
-mock.module('node:https', { defaultExport: { get: httpsGetMock } })
+mock.module('node:https', {
+  defaultExport: { get: httpsGetMock },
+  namedExports: { Agent }
+})
 
 const { downloadAudio, transcribe, transcriptionText } =
   await import('../src/utils.js')
