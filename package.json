@@ -21,7 +21,7 @@
   "devDependencies": {
     "@babel/core": "^8.1.5",
     "@babel/eslint-parser": "^8.1.2",
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.1.0",
     "@eslint/js": "^10.0.1",
     "eslint": "^10.15.0",
