@@ -16,7 +16,7 @@
     "sinon": "^22.1.0"
   },
   "dependencies": {
-    "@google-cloud/pubsub": "^6.5.0",
+    "@google-cloud/pubsub": "^6.5.2",
     "@google-cloud/storage": "^9.0.0",
     "@manypkg/find-root": "^3.1.0",
     "@slack/bolt": "^5.2.0",
